@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protección de Datos en ProSalud</title>
+  <link rel="StyleSheet" href="scss/css/saludcare.css" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="contenedor">
+    <header class="cabecera navbar-modern">
+      <div class="container-lg d-flex align-items-center justify-content-between">
+        <a href="Index.html" class="logo-link">
+          <div class="logo">
+            <img src="./img/logoTipoSaludCare.png" alt="ProSalud Logo" />
+          </div>
+        </a>
+        <nav class="navbar-nav">
+          <a href="Index.html" class="nav-item"><i class="fas fa-home"></i> INICIO</a>
+          <a href="consultas.html" class="nav-item"><i class="fas fa-stethoscope"></i> CONSULTAS</a>
+          <a href="videoconsultas.html" class="nav-item"><i class="fas fa-video"></i> VIDEO CONSULTAS</a>
+          <a href="reseñas.html" class="nav-item"><i class="fas fa-star"></i> RESEÑAS</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="login.html" class="btn-login">INICIAR SESIÓN</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="contenido">
+      <section class="hero-section py-5">
+        <div class="container-lg">
+          <h1 style="color: #1e40af; font-weight:800; margin-bottom:1rem;">Protección de Datos Personales</h1>
+          <p class="lead text-muted" style="font-size:1.05rem; max-width:700px;">En ProSalud, la seguridad y privacidad de tus datos es nuestra prioridad máxima. Conoce cómo protegemos tu información.</p>
+        </div>
+      </section>
+
+      <section class="container-lg py-5">
+        <!-- Video informativo -->
+        <div class="row g-4 mb-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 shadow-lg rounded">
+              <iframe src="https://www.youtube.com/embed/TT0IXwuajAE?si=3-cI7IyaFHePC0nL" title="Protección de Datos en ProSalud" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h4 style="color:#1e40af; font-weight:700; margin-bottom:1.5rem;">¿Cómo protegemos tus datos?</h4>
+            <ul class="list-unstyled" style="color:#555; line-height:2;">
+              <li><i class="fas fa-shield-alt" style="color:#1e40af; margin-right:0.75rem; font-weight:bold;"></i> <strong>Encriptación SSL/TLS</strong><br><span style="font-size:0.9rem; color:#888;">Todas las transmisiones están cifradas</span></li>
+              <li><i class="fas fa-lock" style="color:#1e40af; margin-right:0.75rem; font-weight:bold;"></i> <strong>Contraseñas Seguras</strong><br><span style="font-size:0.9rem; color:#888;">Almacenadas con hash bcrypt de múltiples capas</span></li>
+              <li><i class="fas fa-server" style="color:#1e40af; margin-right:0.75rem; font-weight:bold;"></i> <strong>Servidores Seguros</strong><br><span style="font-size:0.9rem; color:#888;">En data centers certificados ISO 27001</span></li>
+              <li><i class="fas fa-eye-slash" style="color:#1e40af; margin-right:0.75rem; font-weight:bold;"></i> <strong>Acceso Limitado</strong><br><span style="font-size:0.9rem; color:#888;">Solo personal autorizado accede a datos sensibles</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Principios de protección -->
+        <div class="row g-4 mb-5">
+          <div class="col-lg-4">
+            <div class="card shadow-sm h-100" style="border:none; border-top:4px solid #1e40af;">
+              <div class="card-body">
+                <h6 style="color:#1e40af; font-weight:700; margin-bottom:1rem;">
+                  <i class="fas fa-lightbulb" style="margin-right:0.5rem;"></i> Transparencia
+                </h6>
+                <p class="text-muted" style="font-size:0.95rem;">Te informamos claramente qué datos recopilamos, cómo los usamos y con quién los compartimos.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card shadow-sm h-100" style="border:none; border-top:4px solid #1e40af;">
+              <div class="card-body">
+                <h6 style="color:#1e40af; font-weight:700; margin-bottom:1rem;">
+                  <i class="fas fa-hand-holding-heart" style="margin-right:0.5rem;"></i> Consentimiento
+                </h6>
+                <p class="text-muted" style="font-size:0.95rem;">Nunca compartimos tus datos sin tu consentimiento explícito y puedes revocar permisos en cualquier momento.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card shadow-sm h-100" style="border:none; border-top:4px solid #1e40af;">
+              <div class="card-body">
+                <h6 style="color:#1e40af; font-weight:700; margin-bottom:1rem;">
+                  <i class="fas fa-recycle" style="margin-right:0.5rem;"></i> Control Total
+                </h6>
+                <p class="text-muted" style="font-size:0.95rem;">Tienes derecho a acceder, modificar o eliminar tus datos personales en cualquier momento.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Derechos ARCO -->
+        <div class="card shadow-sm mb-5" style="border:none; border-left:4px solid #1e40af; background:#f8f9fa;">
+          <div class="card-body p-4">
+            <h5 style="color:#1e40af; font-weight:700; margin-bottom:1.5rem;">
+              <i class="fas fa-certificate" style="margin-right:0.5rem;"></i> Tus Derechos ARCO
+            </h5>
+            <p class="text-muted mb-3">Conforme a la Ley Federal de Protección de Datos Personales en Posesión de Particulares (LFPDPPP), tienes derecho a:</p>
+            <div class="row">
+              <div class="col-md-6">
+                <h6 style="color:#1e40af; font-weight:600; margin-bottom:0.75rem;">
+                  <i class="fas fa-eye" style="margin-right:0.5rem;"></i> Acceso
+                </h6>
+                <p style="font-size:0.9rem; color:#666; margin-bottom:1.5rem;">Solicitar acceso a tus datos personales almacenados en nuestros sistemas.</p>
+
+                <h6 style="color:#1e40af; font-weight:600; margin-bottom:0.75rem;">
+                  <i class="fas fa-edit" style="margin-right:0.5rem;"></i> Rectificación
+                </h6>
+                <p style="font-size:0.9rem; color:#666; margin-bottom:1.5rem;">Corregir datos inexactos o incompletos que tengamos sobre ti.</p>
+              </div>
+              <div class="col-md-6">
+                <h6 style="color:#1e40af; font-weight:600; margin-bottom:0.75rem;">
+                  <i class="fas fa-ban" style="margin-right:0.5rem;"></i> Cancelación
+                </h6>
+                <p style="font-size:0.9rem; color:#666; margin-bottom:1.5rem;">Solicitar la eliminación de tus datos cuando ya no sean necesarios.</p>
+
+                <h6 style="color:#1e40af; font-weight:600; margin-bottom:0.75rem;">
+                  <i class="fas fa-share-alt" style="margin-right:0.5rem;"></i> Oposición
+                </h6>
+                <p style="font-size:0.9rem; color:#666; margin-bottom:0;">Rechazar el uso de tus datos para fines específicos.</p>
+              </div>
+            </div>
+            <div class="mt-4 pt-4" style="border-top:1px solid #ddd;">
+              <p class="text-muted mb-2" style="font-size:0.9rem;"><strong>Para ejercer tus derechos ARCO, contacta a:</strong></p>
+              <p style="color:#1e40af; font-weight:600; margin-bottom:0.5rem;">Email: <a href="mailto:privacidad@prosalud.com" style="color:#1e40af;">privacidad@prosalud.com</a></p>
+              <p style="color:#1e40af; font-weight:600; margin-bottom:0;">Tel: <strong>+52 55 1234 5678</strong> (Ext. 5)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estándares y certificaciones -->
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="card shadow-sm text-center" style="border:none;">
+              <div class="card-body">
+                <i class="fas fa-certificate" style="color:#1e40af; font-size:2.5rem; margin-bottom:1rem;"></i>
+                <h6 style="color:#1e40af; font-weight:700;">ISO 27001</h6>
+                <p class="text-muted" style="font-size:0.85rem;">Gestión de seguridad de información</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="card shadow-sm text-center" style="border:none;">
+              <div class="card-body">
+                <i class="fas fa-shield-alt" style="color:#1e40af; font-size:2.5rem; margin-bottom:1rem;"></i>
+                <h6 style="color:#1e40af; font-weight:700;">GDPR</h6>
+                <p class="text-muted" style="font-size:0.85rem;">Regulación General de Protección de Datos</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="card shadow-sm text-center" style="border:none;">
+              <div class="card-body">
+                <i class="fas fa-lock" style="color:#1e40af; font-size:2.5rem; margin-bottom:1rem;"></i>
+                <h6 style="color:#1e40af; font-weight:700;">SSL/TLS</h6>
+                <p class="text-muted" style="font-size:0.85rem;">Encriptación de datos en tránsito</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="card shadow-sm text-center" style="border:none;">
+              <div class="card-body">
+                <i class="fas fa-check-double" style="color:#1e40af; font-size:2.5rem; margin-bottom:1rem;"></i>
+                <h6 style="color:#1e40af; font-weight:700;">HIPAA</h6>
+                <p class="text-muted" style="font-size:0.85rem;">Ley de Portabilidad y Responsabilidad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie" style="background:linear-gradient(135deg, #1e40af 0%, #2563eb 100%); color:white; padding:2rem 0;">
+      <div class="container-lg">
+        <div style="text-align:center; font-size:1.1rem;">
+          <ul class="list-unstyled" style="margin-bottom:1.5rem;">
+            <li style="display:inline; margin:0 1.5rem;"><a href="politicas.html" style="color:white; text-decoration:none; opacity:0.9; font-weight:500;">Políticas de Privacidad</a></li>
+            <li style="display:inline; margin:0 1.5rem;"><a href="accesibilidad.html" style="color:white; text-decoration:none; opacity:0.9; font-weight:500;">Accesibilidad</a></li>
+            <li style="display:inline; margin:0 1.5rem;"><a href="protecciondatos.html" style="color:white; text-decoration:none; opacity:0.9; font-weight:500;">Protección de Datos</a></li>
+          </ul>
+          <p style="margin:0; opacity:0.85; font-size:0.95rem;">&copy; 2026 ProSalud. Todos los derechos reservados.</p>
+          <p style="margin:0.5rem 0 0; opacity:0.85; font-size:0.95rem;">Hecho con <i class="fas fa-heart" style="color:#ff6b6b;"></i> para tu salud.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

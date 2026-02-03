@@ -1,0 +1,486 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+.cabecera {
+  background-color: #1e40af;
+  min-height: 15%;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-modern {
+  background: linear-gradient(90deg, #1e40af 0%, #2563eb 100%);
+  box-shadow: 0 4px 15px rgba(30, 64, 175, 0.1);
+  padding: 0.75rem 0;
+  min-height: auto;
+}
+
+.logo-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  width: auto;
+  height: auto;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-login {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-login:hover {
+  background: white;
+  color: #1e40af;
+  border-color: white;
+  transform: translateY(-2px);
+}
+
+.textoCabecera {
+  color: #fff;
+  display: flex;
+  justify-content: space-evenly;
+  flex: 1;
+  align-items: center;
+}
+
+.inicio,
+.consultas,
+.videoconsulta,
+.sesion {
+  margin-top: 10px;
+  margin-right: 10px;
+}
+
+.inicio a,
+.consultas a,
+.videoconsulta a,
+.sesion a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.inicio a:hover,
+.consultas a:hover,
+.videoconsulta a:hover,
+.sesion a:hover {
+  color: #000;
+}
+
+.logo {
+  display: flex;
+  width: 384px;
+  height: 112px;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.logoPie {
+  display: flex;
+  margin-left: 10px;
+  width: 100%;
+  height: 129px;
+}
+
+.logoPie img {
+  width: 100%;
+  height: 100%;
+}
+
+.contenido {
+  min-width: 100%;
+  min-height: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.borde {
+  border: 5px dashed #000;
+  margin: 2rem;
+}
+
+.background {
+  background: rgba(12, 74, 26, 0.2509803922);
+  border-radius: 8px;
+}
+
+.contenidoDcha {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.btn1 {
+  background-color: rgba(32, 89, 34, 0.6862745098);
+  color: whitesmoke;
+  border-radius: 1rem;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn1:hover {
+  background-color: #1e40af;
+  transition: background-color 0.3s;
+}
+
+.pie {
+  background-color: #b8b8b8;
+  min-height: 15%;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.pie img {
+  filter: saturate(10);
+}
+
+.pie a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.pie a:hover {
+  color: #000;
+}
+
+.contenedorInicio {
+  box-sizing: border-box;
+  width: 80%;
+  max-width: 600px;
+  margin: 20px auto;
+  height: 80%;
+  border: 2px dashed #000;
+  padding: 20px;
+}
+
+.contenedorInicio h4 {
+  text-align: center;
+}
+
+.form {
+  width: 100%;
+  height: 55px;
+  max-width: 400px;
+  position: relative;
+  overflow: hidden;
+  margin: 5px;
+}
+
+.form input {
+  width: 100%;
+  height: 100%;
+  background: none;
+  color: #0c4a1a;
+  padding-top: 15px;
+  border: none;
+  outline: 0px;
+}
+
+.form .lbl {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  border-bottom: 1px solid #c7c7c7;
+}
+
+.form .lbl:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 100%;
+  border-bottom: 3px solid #0c4a1a;
+  transform: translateX(-100%);
+  transition: all 0.3s ease;
+}
+
+.text {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  transition: all 0.3s ease;
+  color: #0c4a1a;
+}
+
+.form input:focus + .lbl .text,
+.form input:valid + .lbl .text {
+  transform: translateY(-150%);
+  font-size: 14px;
+  color: #0c4a1a;
+}
+
+.form input:focus + .lbl:after {
+  transform: translateX(0%);
+}
+
+.formulario {
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10%;
+}
+
+.acceso {
+  margin-top: 1em;
+}
+
+.login {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.izq {
+  height: 80%;
+  width: 50%;
+  margin: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.cita {
+  width: 80%;
+}
+
+.especialidad {
+  width: 80%;
+}
+
+.especialidad label {
+  width: 100%;
+}
+
+.dcha {
+  height: 80%;
+  width: 50%;
+  margin: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contenedorMedicos {
+  border: 5px dashed #000;
+  text-align: center;
+}
+
+.contenedorMedicos p {
+  text-align: center;
+  margin: 1rem;
+}
+
+.contenedorMedico {
+  border: 5px dashed #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem;
+}
+
+.doctor {
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  margin: 1em;
+}
+
+@media only screen and (max-width: 950px) {
+  .responsive {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+  }
+}
+@media only screen and (max-width: 950px) {
+  .cabecera {
+    flex-direction: column;
+    height: auto;
+  }
+  .cita,
+  .especialidad,
+  .button {
+    margin: 1em;
+  }
+  .contenidoIzq p {
+    height: auto;
+  }
+  .logoPie {
+    display: none;
+  }
+  .textoPie {
+    font-size: small;
+  }
+}
+@media screen and (max-width: 450px) {
+  #contenedorMedicos,
+  #contenedorMedico {
+    border: none;
+  }
+  .contenedorMedico img {
+    display: none;
+  }
+  .contenedorMedicos {
+    width: 50%;
+  }
+  #doctor {
+    margin: 0;
+  }
+  .textoPie {
+    font-size: 70%;
+  }
+  .logo {
+    width: auto;
+  }
+}
+html,
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.contenedor {
+  width: 100%;
+  height: 100%;
+}
+
+/* Mejoras responsive para el hero */
+.hero-section {
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.02) 0%, rgba(30, 64, 175, 0.05) 100%);
+  min-height: auto;
+}
+
+.hero-content {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.badge {
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 40px rgba(30, 64, 175, 0.15) !important;
+}
+
+a[href*="consulta"],
+a[href*="videoconsulta"] {
+  transition: all 0.3s ease;
+}
+
+a[href*="consulta"]:hover {
+  background: #1530a0 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(30, 64, 175, 0.3);
+}
+
+a[href*="videoconsulta"]:hover {
+  background: #1e40af !important;
+  color: white !important;
+  transform: translateY(-2px);
+}
+
+/* Force-navbar horizontal overrides to prevent accidental stacking
+   These rules are highly specific and use !important to override legacy styles
+*/
+.cabecera.navbar-modern {
+  flex-direction: row !important;
+  align-items: center !important;
+}
+.cabecera.navbar-modern .navbar-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 1.5rem !important;
+  align-items: center !important;
+}
+.cabecera.navbar-modern .nav-item {
+  white-space: nowrap !important;
+}
+
